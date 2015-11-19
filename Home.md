@@ -1,4 +1,4 @@
-<h2><a href="http://releases.pgnsoft.com.br/index.php/panorama/jQuery-File-Upload-DotNET">Project Progress</a></h2>
+<h2><a href="http://www.apphub.pgnsoft.com.br/jqueryfileupload">See here the Official Page</a></h2>
 
 
 
